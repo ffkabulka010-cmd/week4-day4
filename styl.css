@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    max-width: 1500px;
+    margin: 0 auto;
+}
+.salom1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    border-bottom: 1px solid grey;
+}
+.salom2{
+    color:green;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.salom3{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px; 
+        border-bottom: 1px solid grey;
+}
